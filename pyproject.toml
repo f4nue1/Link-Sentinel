@@ -1,0 +1,20 @@
+[project]
+name = "link-sentinel"
+version = "0.1.0"
+description = "Crawl local markdown docs for broken links and corrupt media, with a health score."
+authors = [{ name = "Fanueal Gessese" }]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["markdown", "links", "documentation", "linkcheck", "ci"]
+dependencies = []  # standard library only
+
+[project.scripts]
+linksentinel = "linksentinel.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["linksentinel"]
